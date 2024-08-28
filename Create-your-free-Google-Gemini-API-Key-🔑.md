@@ -33,6 +33,7 @@ You can view the pricing  <a href="https://ai.google.dev/pricing" target="_blank
 7. Paste it into the **<a href="https://infinite-tales-rpg.vercel.app/game/settings/ai" target="_blank">Infinite Tales RPG settings page</a>**
 
 ![copypaste](https://github.com/JayJayBinks/infinite-tales-rpg/blob/main/docs/gemini/7pastetogame.PNG)
+
 8. Click on **"Quickstart: New Random Tale"** to let the AI create a new game for you.
 
 **That's it, you now have free and unlimited access to Infinite Tales RPG.** 
