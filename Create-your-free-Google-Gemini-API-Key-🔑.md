@@ -1,5 +1,3 @@
-## Create your free Google Gemini API Key 🔑
-
 Just follow the instructions below. You will need a Google account.
 
 **There is no cost to use the Gemini 1.5 flash model for limited use.**
